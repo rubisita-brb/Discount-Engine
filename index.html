@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discount Engine</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <form>
+            <h1>Discount Calculator</h1>
+
+            <div class="form-group">
+                <label for="purchaseAmount">Purchase Amount ($)</label>
+                <input id="purchaseAmount" type="number" placeholder="Enter amount">
+            </div>
+
+            <div class="form-group">
+                <label for="hasCoupon">Do you have a coupon?</label>
+                <select id="hasCoupon">
+                    <option value="false">No</option>
+                    <option value="true">Yes</option>
+                </select>
+            </div>
+
+            <button type="button" onclick="calculateDiscount()">Calculate</button>
+
+            <p id="result">Final Price: $0</p>
+        </form>
+    </div>
+
+    <script src="js/logic.js"></script>
+</body>
+</html>
